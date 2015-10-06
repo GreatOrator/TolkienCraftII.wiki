@@ -9,9 +9,10 @@ Once started, many don't continue to read the full text of the HQM and customNPC
 After being at a loss of what to do next, they fail to talk to all the customNPCs in the town when they feel that they are stuck (despite the quest text telling them to do so at various points). They also don't go back and read the HQM and customNPC quest text in full (granted, the customNPC ones go away when 'completed' so you can't go back and read them again - but AFAIK once those are completed they are no longer relevant; the HQM ones you can always go back and re-read).
 Command Blocks need to be enabled if on a server for the NPC's to function properly.
 HQM is disabled on first load and must be enabled the first time and will work thereafter.
+
 **Q:** Where is the map?
 
-**A:** As of version 2.3.14 the map is no longer included with the client side version. There is a new button on the main menu specifically to take you to the map download if you need/want it.
+**A:** As of version 2.3.14 the map is no longer included with the client side version and 2.7.3 and later for the server. There is a new button on the main menu specifically to take you to the map download if you need/want it.
 Curseforge is where the map download is now at.
 Download the archive, extract contents to minecraft folder of FTB instance for modpack.
 Start new world.
@@ -46,9 +47,9 @@ JVM arguments that @SatanicSanta put together
 Optifine even can help
 **Q:** Am I supposed to steal everything?
 
-**A: **That’s up to you. This is minecraft and this pack was set up to allow players total freedom unlike your traditional skyblock/HQM packs. Just ask yourself, am I a hero or a villain?
+**A:** That’s up to you. This is minecraft and this pack was set up to allow players total freedom unlike your traditional skyblock/HQM packs. Just ask yourself, am I a hero or a villain?
 
-**Q: **Why does the HQM book tell me I can claim reward when I cannot?
+**Q:** Why does the HQM book tell me I can claim reward when I cannot?
 
 **A:** That is a known bug and while they have posted about a work-around until they release a fix, I personally do not want to go back through 150 quests to change them.
 
@@ -65,13 +66,13 @@ If none of the above, a full crash log is necessary, put it on pastebin and post
 
 **A:** Short answer, No. Long answer, still no. I spent a lot of time (this pack was built before release over the course of 6-8 months) deciding on the overall theme I was going for. Not too high-tech and mostly magical with a lot of options for building and decorating. The only exception to this was Applied Energistics, and that’s all that needs to be said for that. As of this point, the mod list is pretty well set, though I do have a few mods I am watching/waiting on, Aquatic Abyss and also looking at Adventure backpacks, Armorer’s Workshop and Cosmetic Armor.
 
-**Q: **Can you change X in the pack?
+**Q:** Can you change X in the pack?
 
-**A: **Honestly, at this stage no. Most of the balance tweaks I wanted have been fleshed out with the help of my beta testers and in the early stages by the multitudes of others. I feel the configs for the most part are well-balanced and still keep to how the mod devs envisioned their mods being used while still allowing for the different style of play this pack is striving for.
+**A:** Honestly, at this stage no. Most of the balance tweaks I wanted have been fleshed out with the help of my beta testers and in the early stages by the multitudes of others. I feel the configs for the most part are well-balanced and still keep to how the mod devs envisioned their mods being used while still allowing for the different style of play this pack is striving for.
 
 **Q:** I am doing <insert quest> and I can’t seem to get anywhere.
 
-**A: **Refer to the very first question I listed.
+**A:** Refer to the very first question I listed.
 
 **Q:** How do I transfer power, you must add ender i/o or I will never be able to use any power!
 
@@ -79,9 +80,9 @@ If none of the above, a full crash log is necessary, put it on pastebin and post
 
 **Q:** Can I join your server?
 
-**A: **Good question, and that depends. It is whitelisted, and if there are slots available I may add you...in the order you applied and you apply by going to http://www.tolkiencraft.com and fill out the application. I will say that there have been a few (though rare) occasions where I will add someone to the whitelist despite how many we currently have, but this is extremely rare and usually it is for someone I personally know.
+**A:** Good question, and that depends. It is whitelisted, and if there are slots available I may add you...in the order you applied and you apply by going to http://www.tolkiencraft.com and fill out the application. I will say that there have been a few (though rare) occasions where I will add someone to the whitelist despite how many we currently have, but this is extremely rare and usually it is for someone I personally know.
 
-**Q: **Do I need to reset?
+**Q:** Do I need to reset?
 **A:** Major version numbers (For example 2.3.x to 2.4.x) will require a reset. This is typically mentioned several times during the beta phase leading up to a recommended release.
 
 **Q:** This pack is awesome! Just shut up and take my money!
