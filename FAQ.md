@@ -91,7 +91,7 @@ If none of the above, a full crash log is necessary, put it on pastebin and post
 
 **Q:** I can't hit <insert name of boss> Your pack is so broken!
 
-**A:** Yeah, no.  First you can fix this by speaking to Elmn on the docks (Command blocks **MUST **be enabled for this to work) then go back and talk to the NPC for that branch of the quest (Commander, Captain, Reder himself) to get back on track.
+**A:** Yeah, no.  First you can fix this by speaking to Elmn on the docks (Command blocks **MUST** be enabled for this to work) then go back and talk to the NPC for that branch of the quest (Commander, Captain, Reder himself) to get back on track.
 
 **Q:** <insert random question>
 
