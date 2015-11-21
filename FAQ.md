@@ -96,3 +96,7 @@ If none of the above, a full crash log is necessary, put it on pastebin and post
 **Q:** <insert random question>
 
 **A:** Please, for the love of god and all things holy and that you hold dear, at the very least read back a few pages in the topic to make sure your question has not already asked, or, I don’t know, use the topic search feature so lovingly provided by the founders of this forum to see if maybe it has already been answered. If your response to this questions is, “Too lazy to look” then everyone here is too lazy to help.
+
+**Q:** I am trying to make X for a recipe and it isn't what it is supposed to be.
+
+**A:** Yes, I know, and it was for that reason many moons ago I added NoMoreRecipe Conflicts, make the item in a vanilla crafting table and an arrow appears to switch between possible recipes.
