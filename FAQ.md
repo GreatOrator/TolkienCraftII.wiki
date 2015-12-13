@@ -45,6 +45,7 @@ FastCraft by player over at the IC2 forums is a good start to add. No it is not 
 JVM arguments that @SatanicSanta put together
 
 Optifine even can help
+
 **Q:** Am I supposed to steal everything?
 
 **A:** That’s up to you. This is minecraft and this pack was set up to allow players total freedom unlike your traditional skyblock/HQM packs. Just ask yourself, am I a hero or a villain?
@@ -62,7 +63,8 @@ Make sure you have enough memory allocated for the pack. It does need more than 
 Also, are you using Java 7? Java 8 may work, but best results (especially if using the JVM arguments) is for Java 7, make sure you are using 64 bit java as well.
 
 If none of the above, a full crash log is necessary, put it on pastebin and post the link in the thread or no one will help you.
-**Q:** Can you add <insert mod name here>?
+
+**Q:** Can you add *insert mod name here*?
 
 **A:** Short answer, No. Long answer, still no. I spent a lot of time (this pack was built before release over the course of 6-8 months) deciding on the overall theme I was going for. Not too high-tech and mostly magical with a lot of options for building and decorating. The only exception to this was Applied Energistics, and that’s all that needs to be said for that. As of this point, the mod list is pretty well set, though I do have a few mods I am watching/waiting on, Aquatic Abyss and also looking at Adventure backpacks, Armorer’s Workshop and Cosmetic Armor.
 
@@ -83,6 +85,7 @@ If none of the above, a full crash log is necessary, put it on pastebin and post
 **A:** Good question, and that depends. It is whitelisted, and if there are slots available I may add you...in the order you applied and you apply by going to http://www.tolkiencraft.com and fill out the application. I will say that there have been a few (though rare) occasions where I will add someone to the whitelist despite how many we currently have, but this is extremely rare and usually it is for someone I personally know.
 
 **Q:** Do I need to reset?
+
 **A:** Major version numbers (For example 2.3.x to 2.4.x) will require a reset. This is typically mentioned several times during the beta phase leading up to a recommended release.
 
 **Q:** This pack is awesome! Just shut up and take my money!
