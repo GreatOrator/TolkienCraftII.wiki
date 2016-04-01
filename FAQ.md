@@ -98,7 +98,7 @@ If none of the above, a full crash log is necessary, put it on pastebin and post
 
 **Q:** [insert random question]
 
-**A:** Please, for the love of god and all things holy and that you hold dear, at the very least read back a few pages in the topic to make sure your question has not already asked, or, I don’t know, use the topic search feature so lovingly provided by the founders of this forum to see if maybe it has already been answered. If your response to this questions is, “Too lazy to look” then everyone here is too lazy to help. **Also, if you are not using a forge server (i.e. kcauldron, bukkit, spigot, etc) try to recreate the error in a forge only environment first.  If you can, THEN report the bug.  I can not and will not provide support for bugs on anything other than forge. **
+**A:** Please, for the love of god and all things holy and that you hold dear, at the very least read back a few pages in the topic to make sure your question has not already asked, or, I don’t know, use the topic search feature so lovingly provided by the founders of this forum to see if maybe it has already been answered. If your response to this questions is, “Too lazy to look” then everyone here is too lazy to help. **Also, if you are not using a forge server (i.e. kcauldron, bukkit, spigot, etc) try to recreate the error in a forge only environment first.  If you can, THEN report the bug.  I can not and will not provide support for bugs on anything other than forge.**
 
 **Q:** I am trying to make X for a recipe and it isn't what it is supposed to be.
 
